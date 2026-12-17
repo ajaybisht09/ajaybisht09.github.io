@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+
+# No deployed domain yet. After deployment, uncomment the line below and replace
+# YOUR-ACTUAL-DOMAIN with the real homepage host (include any repository subpath).
+# Sitemap: https://YOUR-ACTUAL-DOMAIN/sitemap.xml

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- No deployed domain yet: example.invalid is a reserved placeholder. Before publishing, replace it with the actual homepage URL
+     (include the repository subpath and trailing slash if needed), then enable the Sitemap line in robots.txt. Do not submit this placeholder sitemap. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://example.invalid/</loc></url>
+</urlset>

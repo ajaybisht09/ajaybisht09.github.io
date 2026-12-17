@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8"><base href="../"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ASB Portfolio Tests</title>
+  <link rel="stylesheet" href="css/variables.css"><link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/components.css">
+  <style>main{padding-block:30px}.test-results{list-style:none;padding:0;display:grid;gap:7px}.test-results li{padding:9px 13px;border:1px solid var(--line);border-radius:8px}.pass{color:var(--accent)}.fail{color:#ef8484}.test-fixture{position:absolute;left:-10000px;width:500px}.test-note{margin:15px 0}.file-check{padding:14px;background:var(--surface);border:1px solid var(--line);border-radius:10px}</style>
+  <script src="js/data.js" defer></script><script src="js/theme.js" defer></script><script src="js/navigation.js" defer></script><script src="js/animations.js" defer></script><script src="js/projects.js" defer></script><script src="js/contact.js" defer></script><script src="js/main.js" defer></script><script src="tests/test.js" defer></script>
+</head>
+<body data-test-page="true">
+<main class="wrap"><a href="index.html">← Return to portfolio</a><h1>Portfolio browser tests</h1><p class="test-note">The tests below invoke the actual JavaScript modules without external frameworks. No message is sent, no external URL is opened and no data is uploaded.</p><button type="button" id="run-tests" class="btn solid">Run tests</button><p id="summary" role="status"></p><ul class="test-results" id="results"></ul><div class="file-check"><h2>Check the real index.html</h2><p>Choose the portfolio's index.html. The browser reads it locally, verifies required elements and confirms no hardcoded account URLs. It is not uploaded.</p><input type="file" id="html-file" accept=".html,text/html" aria-label="Select portfolio index.html"><p id="file-status" role="status"></p></div><div class="test-fixture" id="fixture"></div></main>
+</body>
+</html>
